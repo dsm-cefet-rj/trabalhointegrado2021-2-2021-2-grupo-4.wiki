@@ -1,11 +1,10 @@
-# SGHC – Sistema de Gerenciamento de Horas Complementares
+## SGHC – Sistema de Gerenciamento de Horas Complementares
 
 ### **Propósito:**
 Auxiliar no gerenciamento das horas complementares de alunos de graduação de forma intuitiva e funcional.
 
 ### **Business Case:** 
-Muitos alunos têm dificuldades para calcular suas horas de atividades complementares, como por exemplo: Informações salvas e espalhadas em lugares diferentes, que aumentam a chance do aluno perder esses registros; desconhecimento das regras relacionadas às atividades e aos diferentes cursos de graduação; gasto excessivo de tempo para organizar os documentos necessários 
-para comprovar as horas e etc. Nosso sistema tem como objetivo agilizar a
+Muitos alunos têm dificuldades para calcular suas horas de atividades complementares, como por exemplo: Informações salvas e espalhadas em lugares diferentes, que aumentam a chance do aluno perder esses registros; desconhecimento das regras relacionadas às atividades e aos diferentes cursos de graduação; gasto excessivo de tempo para organizar os documentos necessários para comprovar as horas e etc. Nosso sistema tem como objetivo agilizar a
  organização dos alunos de forma simples, onde o valor é o menor gasto de tempo e o registro das informações necessárias.
 
 ### **Processo de Negócio Principal:** 
