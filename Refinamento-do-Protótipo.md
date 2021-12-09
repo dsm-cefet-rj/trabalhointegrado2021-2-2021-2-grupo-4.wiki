@@ -20,15 +20,15 @@
 
 ## Matriz CRUD:
 
-|             -                |  Atividade  |  Curso  |  Validação  |  Oferta  |  Relatório  |
-| ---------------------------- | ----------- | ------- | ----------- | -------- | ----------- |
-|  Painel de Resumo            |  RUD        |   RUD   |      R      |          |             |
-|  Tela de Validação           |      R      |     R   |    CRUD     |          |             |
-|  Tela de Exportação          |       R     |    R    |       R     |    C     |             |
-|  Cadastro de Atividades      |       C     |         |             |          |             |
-|  Cadastro de Curso           |             |    CU   |             |          |             |
-|  Manutenção de Usuário       |             |         |             |          |    CRUD     |
-|  Tela de Oferta de Atividades |            |         |             |   CRUD   |             |
+|             -                |  Atividade  |  Curso  |  Validação  |  Oferta  |  Relatório  | Usuário |
+| ---------------------------- | ----------- | ------- | ----------- | -------- | ----------- | ------- |
+|  Painel de Resumo            |  RUD        |   RUD   |      R      |          |             |  |
+|  Tela de Validação           |      R      |     R   |    CRUD     |          |             |  | 
+|  Tela de Exportação          |       R     |    R    |       R     |          |      C      |  |
+|  Cadastro de Atividades      |       C     |         |             |          |             |  |
+|  Cadastro de Curso           |             |    CU   |             |          |             |  |
+|  Manutenção de Usuário       |             |         |             |          |             |  CRUD |
+|  Tela de Oferta de Atividades |            |         |             |   CRUD   |             |  |
 
 ## Matriz Perfil X Funcionalidade
 
