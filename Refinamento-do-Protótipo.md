@@ -20,7 +20,15 @@
 
 ## Matriz CRUD:
 
-![](https://cefetrjbr-my.sharepoint.com/:i:/r/personal/10821353721_cefet-rj_br/Documents/PSW/MatrizCRUD.PNG?csf=1&web=1&e=cdYWwd)
+|             -                |  Atividade  |  Curso  |  Validação  |  Oferta  |  Relatório  |
+| ---------------------------- | ----------- | ------- | ----------- | -------- | ----------- |
+|  Painel de Resumo            |  RUD        |   RUD   |      R      |          |             |
+|  Tela de Validação           |      R      |     R   |    CRUD     |          |             |
+|  Tela de Exportação          |       R     |    R    |       R     |    C     |             |
+|  Cadastro de Atividades      |       C     |         |             |          |             |
+|  Cadastro de Curso           |             |    CU   |             |          |             |
+|  Manutenção de Usuário       |             |         |             |          |    CRUD     |
+|  Tela de Oferta de Atividades |            |         |             |   CRUD   |             |
 
 ## Matriz Perfil X Funcionalidade
 
