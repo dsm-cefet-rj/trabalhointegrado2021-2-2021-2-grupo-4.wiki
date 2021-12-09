@@ -32,3 +32,14 @@
 
 ## Matriz Perfil X Funcionalidade
 
+|             -                |  Aluno  |  Professor  |  Prof. Validador  |  Administrador  | 
+| ---------------------------- | ------- | ----------- | ----------------- | --------------- |
+|  Painel de Resumo sem edição  |  N      |   N      |      S      |     S     |  
+|  Painel de Resumo sem edição  |  S      |    N     |    N        |     S     |               
+|  Tela de Validação            |   N     |    N     |       S     |     S     |      
+|  Cadastro de Atividade        |   S     |     N    |     N        |    S      |              
+|  Cadastro de Curso            |  S      |    N     |       N      |    S      |             
+|  Manutenção de Usuário        |   N     |    S     |       S      |     S     |             
+|  Tela de Oferta de Atividades |   S    |     S     |      S       |   S  |       
+|  Tela de Exportação           |   N    |     S     |      S       |   S  |      
+
